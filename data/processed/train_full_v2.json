@@ -1,0 +1,302 @@
+[
+    {
+        "instruction": "What is a charging station?",
+        "input": "",
+        "output": "A charging station, also known as a charge point, chargepoint, or electric vehicle supply equipment (EVSE), is a power supply device that supplies electrical power for recharging the on-board battery packs of plug-in electric vehicles."
+    },
+    {
+        "instruction": "What are the two main types of EV chargers?",
+        "input": "",
+        "output": "The two main types of EV chargers are alternating current (AC) charging stations and direct current (DC) charging stations."
+    },
+    {
+        "instruction": "Where are public charging stations typically found?",
+        "input": "",
+        "output": "Public charging stations are typically found street-side or at retail shopping centers, government facilities, and other parking areas."
+    },
+    {
+        "instruction": "What is the definition of electric vehicle supply equipment according to NEC-1999?",
+        "input": "",
+        "output": "The entire unit installed specifically for the purpose of delivering energy from the premises wiring to the electric vehicle, including conductors, electric vehicle connectors, attachment plugs, and all other fittings, devices, power outlets, or apparatuses."
+    },
+    {
+        "instruction": "What are the three levels of charging defined by the US National Electric Transportation Infrastructure Working Council?",
+        "input": "",
+        "output": "Level 1, Level 2, and a third level, although the details of the third level are not specified in the provided text."
+    },
+    {
+        "instruction": "What type of outlet is required for Level 1 charging equipment according to the 1999 NEC?",
+        "input": "",
+        "output": "A standard NEMA 5-20R 3-prong electrical outlet with grounding."
+    },
+    {
+        "instruction": "What is Level 2 charging equipment connected to the EV through?",
+        "input": "",
+        "output": "An inductive paddle (Magne Charge) or a conductive connector (Avcon)."
+    },
+    {
+        "instruction": "What is DC fast-charging and how does it work?",
+        "input": "",
+        "output": "DC fast-charging is a type of charging where grid AC power is passed through an AC-to-DC converter in the station before reaching the vehicle's battery, bypassing any AC-to-DC converter on board the vehicle."
+    },
+    {
+        "instruction": "What standard defines the general physical, electrical, communication, and performance requirements for EV charging systems used in North America?",
+        "input": "",
+        "output": "SAE J1772, initially developed in 2001 by the Society of Automotive Engineers (SAE International)."
+    },
+    {
+        "instruction": "What is the North American Charging System (NACS) and who developed it?",
+        "input": "",
+        "output": "The North American Charging System (NACS) was developed by Tesla, Inc. for use in the company's vehicles."
+    },
+    {
+        "instruction": "Which automakers have committed to equipping their North American vehicles with NACS connectors?",
+        "input": "",
+        "output": "Ford, General Motors, Rivian, Volvo, Polestar, Mercedes-Benz, Nissan, Honda, Jaguar, Fisker, Hyundai, BMW, Toyota, Subaru, and Lucid Motors have all committed to equipping their North American vehicles with NACS connectors."
+    },
+    {
+        "instruction": "What is the Megawatt Charging System (MCS) and what is its intended use?",
+        "input": "",
+        "output": "The Megawatt Charging System (MCS) is an extension to the CCS DC fast-charging standard, intended to provide higher power charging for large commercial vehicles, including Class 8, and possibly 6 and 7, including school and transit buses."
+    },
+    {
+        "instruction": "What is the theoretical maximum power of the MCS charge ports?",
+        "input": "",
+        "output": "4.5 megawatts (MW)"
+    },
+    {
+        "instruction": "What is the maximum DC voltage and continuous rating specified in the aggregated requirements for MCS charge ports?",
+        "input": "",
+        "output": "1000 V DC (optionally, 1500 V DC) and 3000 A"
+    },
+    {
+        "instruction": "What types of connectors are commonly used for electric vehicle charging?",
+        "input": "",
+        "output": "Type 1, Type 2, CCS Combo 1 and 2, CHAdeMO, and Tesla"
+    },
+    {
+        "instruction": "What type of connectors are commonly used in North America for electric vehicles?",
+        "input": "",
+        "output": "Combo 1 style vehicle inlets."
+    },
+    {
+        "instruction": "Which companies back the CHAdeMO standard for electric vehicle charging?",
+        "input": "",
+        "output": "Nissan, Mitsubishi, and Toyota."
+    },
+    {
+        "instruction": "How long does it take to charge an electric vehicle to 80% using either the CHAdeMO or SAE J1772 Combo standard?",
+        "input": "",
+        "output": "Approximately 20 minutes."
+    },
+    {
+        "instruction": "What is the standard connector for Electric Vehicles in the United States?",
+        "input": "",
+        "output": "The Avcon butt-and-pin connector was the de facto standard for the United States, but by 2009, J1772 had adopted the round pin-and-sleeve (Yazaki) connector as its standard implementation."
+    },
+    {
+        "instruction": "What factors affect the charging time of an Electric Vehicle?",
+        "input": "",
+        "output": "The charging time of an Electric Vehicle depends on the battery's capacity, power density, and charging power."
+    },
+    {
+        "instruction": "What is the target minimum range for a zero-emission vehicle as specified by the California Air Resources Board?",
+        "input": "",
+        "output": "The California Air Resources Board specified a target minimum range of 150 miles (240 km) to qualify as a zero-emission vehicle."
+    },
+    {
+        "instruction": "What is the formula to calculate charging time for an Electric Vehicle?",
+        "input": "",
+        "output": "The charging time can be calculated by dividing the battery capacity in kWh by the charging power in kW."
+    },
+    {
+        "instruction": "What is the typical electric range of a plug-in hybrid vehicle as of 2022?",
+        "input": "",
+        "output": "The typical electric range of a plug-in hybrid vehicle is 15 to 60 miles."
+    },
+    {
+        "instruction": "How do Electric Vehicles charge their batteries from the AC power supplied by the electrical grid?",
+        "input": "",
+        "output": "Electric Vehicles have a small AC-to-DC converter built into the vehicle, which converts the AC power from the grid to DC power to charge the battery."
+    },
+    {
+        "instruction": "What is DC fast charging?",
+        "input": "",
+        "output": "DC fast charging is a method where the AC-to-DC conversion is performed by the charging station, and DC power is supplied to the vehicle directly, bypassing the built-in converter."
+    },
+    {
+        "instruction": "Why are public charging stations essential?",
+        "input": "",
+        "output": "Public charging stations are essential for longer drives and for vehicles that lack access to a home charging station, such as those in multi-family housing."
+    },
+    {
+        "instruction": "How do charging stations typically operate?",
+        "input": "",
+        "output": "Charging stations can operate in various ways, including charging by the minute or by the amount of energy received, and they often have safety sensors and connection sensing mechanisms to manage the charging process."
+    },
+    {
+        "instruction": "How many public EV charging points are there worldwide as of May 2023?",
+        "input": "",
+        "output": "Over 3.9 million"
+    },
+    {
+        "instruction": "Which country has the largest and most diverse vehicle charging network in the world as of July 2024?",
+        "input": "",
+        "output": "China"
+    },
+    {
+        "instruction": "How many public DC fast-charging stations did Japan have as of December 2012?",
+        "input": "",
+        "output": "1,381"
+    },
+    {
+        "instruction": "What is the target number of fast charging stations the Dutch government aims to establish by 2015?",
+        "input": "",
+        "output": "Over 200 fast charging stations."
+    },
+    {
+        "instruction": "How many charging stations were operational in the United States as of August 2018?",
+        "input": "",
+        "output": "18,000 charging stations."
+    },
+    {
+        "instruction": "What is the year by which the UK government plans to ban the sale of new petrol and diesel vehicles?",
+        "input": "",
+        "output": "2035."
+    },
+    {
+        "instruction": "What is the goal of the US plan for electric vehicle charging stations by 2030?",
+        "input": "",
+        "output": "To have a standardized nationwide network of 500,000 electric vehicle charging stations that will be agnostic to EV brands, charging companies, or location."
+    },
+    {
+        "instruction": "Which companies have agreements with Electrify America for their electric vehicles to use its network of chargers?",
+        "input": "",
+        "output": "Audi, BMW, Ford, Hyundai, Kia, Lucid Motors, Mercedes, Volkswagen, and more."
+    },
+    {
+        "instruction": "How much will the US provide to states through the National Electric Vehicle Infrastructure Formula Program to build charging stations between 2022 and 2026?",
+        "input": "",
+        "output": "US$5 billion"
+    },
+    {
+        "instruction": "What is the estimated cost of installing a charging station in South Africa?",
+        "input": "",
+        "output": "The cost of installing a charging station is estimated to be between R500,000 and R2 million."
+    },
+    {
+        "instruction": "How many new EVs are sold per year in South Africa as of 2025?",
+        "input": "",
+        "output": "Around 3,500 new EVs are sold per year in South Africa as of 2025."
+    },
+    {
+        "instruction": "What percentage of electric vehicle charging is done at home?",
+        "input": "",
+        "output": "Over 80% of electric vehicle charging is done at home."
+    },
+    {
+        "instruction": "What is the range per hour of charging for a standard 120 volt outlet?",
+        "input": "",
+        "output": "Less than 5 miles (8.0 km) of range per hour of charging."
+    },
+    {
+        "instruction": "How many miles of range per hour can Level 2 charging stations deliver?",
+        "input": "",
+        "output": "Up to more than 30 miles (48 km) of range per hour."
+    },
+    {
+        "instruction": "What is the power supply of a NEMA 14-50 receptacle when wired to a 50-ampere circuit?",
+        "input": "",
+        "output": "Up to 9.6 kilowatts."
+    },
+    {
+        "instruction": "What was the first modern attempt at the battery switching model?",
+        "input": "",
+        "output": "The Better Place network."
+    },
+    {
+        "instruction": "How long did a battery swap with the Tesla Model S take?",
+        "input": "",
+        "output": "Just over 90 seconds."
+    },
+    {
+        "instruction": "How many battery swap stations had Nio built across China and Europe by 2022?",
+        "input": "",
+        "output": "More than 900."
+    },
+    {
+        "instruction": "What are the most common locations for charging electric vehicles?",
+        "input": "",
+        "output": "Residences are the most common charging location for electric vehicles."
+    },
+    {
+        "instruction": "How do public charge stations typically operate?",
+        "input": "",
+        "output": "Public charge stations may charge a fee or offer free service based on government or corporate promotions, with varying charge rates for convenience and speed."
+    },
+    {
+        "instruction": "What types of charging methods are available for electric vehicles?",
+        "input": "",
+        "output": "Available charging methods include wired charging with AC Type 1/Type 2 plugs, wireless charging with inductive mats, and mobile charging with a fuel generator or large battery."
+    },
+    {
+        "instruction": "Can Electric Vehicles be powered by renewable energy sources?",
+        "input": "",
+        "output": "Yes, Electric Vehicles can be powered by renewable energy sources like wind, solar, hydropower, geothermal, biogas, and some low-impact hydroelectric sources."
+    },
+    {
+        "instruction": "What is the purpose of Vehicle-to-grid scenarios?",
+        "input": "",
+        "output": "Vehicle-to-grid scenarios allow the vehicle battery to supply the grid during periods of peak demand."
+    },
+    {
+        "instruction": "Are there any companies that have invested in solar-powered electric vehicle charging stations?",
+        "input": "",
+        "output": "Yes, companies like Electrify America and Tesla have invested in solar-powered electric vehicle charging stations, with Electrify America investing over $5 million to develop over 50 solar-powered EV charging stations in rural California."
+    },
+    {
+        "instruction": "What type of solar panels are used in the E-Move Charging Station?",
+        "input": "",
+        "output": "Monocrystalline solar panels."
+    },
+    {
+        "instruction": "What is the power supply of the vertical-axis wind turbine in the Sanya SkyPump?",
+        "input": "",
+        "output": "4 kW."
+    },
+    {
+        "instruction": "In which year is the work on Sweden's electrified road project scheduled for completion?",
+        "input": "",
+        "output": "2025."
+    },
+    {
+        "instruction": "What are the minimum requirements for installing an Electric Vehicle wall connector?",
+        "input": "",
+        "output": "The minimum requirements for installing an Electric Vehicle wall connector include service wiring, circuit breaker requirements, and determining the best location for the wall connector."
+    },
+    {
+        "instruction": "What are the different types of service wiring for Electric Vehicle wall connectors?",
+        "input": "",
+        "output": "The different types of service wiring for Electric Vehicle wall connectors include 400V Three-Phase With Neutral, 230V Single-Phase With Neutral, 230V Single-Phase Without Neutral, and 230V Three-Phase Without Neutral."
+    },
+    {
+        "instruction": "What is the first step in the installation process of an Electric Vehicle wall connector?",
+        "input": "",
+        "output": "The first step in the installation process of an Electric Vehicle wall connector is to check the box contents and prepare for installation, which includes installing the low profile bracket for rear or bottom entry wiring or the top entry bracket for top entry wiring."
+    },
+    {
+        "instruction": "What is the email address to send feedback or suggestions regarding the quality of the Tesla manual?",
+        "input": "",
+        "output": "ownersmanualfeedback@teslamotors.com"
+    },
+    {
+        "instruction": "What is the policy regarding modification, reproduction, or copying of the information in the Tesla document?",
+        "input": "",
+        "output": "The material may not be modified, reproduced or copied, in whole or in part, without the prior written permission of Tesla Motors, Inc. and its licensors."
+    },
+    {
+        "instruction": "Where can additional information about Tesla products be obtained?",
+        "input": "",
+        "output": "Additional information is available upon request."
+    }
+]

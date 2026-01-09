@@ -1,0 +1,15 @@
+# Ignore Model Files (Too large for GitHub)
+models/*.gguf
+*.bin
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore Virtual Environment
+venv/
+.env
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
